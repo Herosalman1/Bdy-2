@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Zee TV Live — Tvivu Embed</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
     body {
       margin: 0;
       padding: 16px;
@@ -34,38 +31,13 @@
       display: block;
       background: #000;
     }
-    .actions {
-      max-width: 1180px;
-      margin: 10px auto 0;
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .btn {
-      appearance: none;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      background: #131924;
-      color: #e6edf3;
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 12px;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-    }
-    .btn.primary {
-      background: #10b981;
-      color: #06130d;
-      border-color: #10b981;
-    }
   </style>
 </head>
 <body>
   <!-- Source: https://tvivu.com/watch/zee-tv -->
   <div class="player-wrap" data-source-url="https://tvivu.com/watch/zee-tv">
     <iframe
-      id="zeeFrame"
-      src="https://tvivu.com/embed/zee-tv"
+      src="https://tvivu.com/watch/zee-tv-hd-de"
       title="Zee TV - Tvivu"
       allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
       allowfullscreen="true"
@@ -74,23 +46,5 @@
       mozallowfullscreen="true"
     ></iframe>
   </div>
-
-  <div class="actions">
-    <button id="reloadBtn" class="btn" type="button">Reload Embed</button>
-    <a class="btn primary" href="https://tvivu.com/watch/zee-tv" target="_blank" rel="noopener noreferrer">Open Official (1/2)</a>
-  </div>
-
-  <script>
-    (function () {
-      const frame = document.getElementById("zeeFrame");
-      const reloadBtn = document.getElementById("reloadBtn");
-      reloadBtn.addEventListener("click", function () {
-        frame.src = "https://tvivu.com/embed/zee-tv?_t=" + Date.now();
-      });
-    })();
-  </script>
 </body>
 </html>
-```[cite: 6, 7, 8]
-
-Agar aap chahein toh `/watch/zee-tv` par `1/2` chalate waqt Network/API response check karke dekha ja sakta hai ki `1/2` kis stream source se aa raha hai—kya aap uska stream endpoint ya URL check karna chahenge?
