@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zee TV Live — DTV World</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 16px;
+      background: #0a0d12;
+      color: #e0e0e0;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .player-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      overflow: hidden;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .player-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      background: #000;
+      transform-origin: center top;
+      transform: translate(0px, -96px) scale(1.16);
+    }
+  </style>
+</head>
+<body>
+  <!-- Source: https://dtvworld.in/live-tv/channel/zee-tv/300396 -->
+  <div class="player-wrap" data-source-url="https://dtvworld.in/live-tv/channel/zee-tv/300396">
+    <iframe
+      id="dtvFrame"
+      src="https://dtvworld.in/live-tv/channel/zee-tv/300396"
+      title="Zee TV - DTV World"
+      scrolling="no"
+      allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+      allowfullscreen="true"
+      frameborder="0"
+      webkitallowfullscreen="true"
+      mozallowfullscreen="true"
+    ></iframe>
+  </div>
+</body>
+</html>
